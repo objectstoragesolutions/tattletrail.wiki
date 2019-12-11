@@ -20,4 +20,4 @@ Required application variables:
 
 [Environment variables as file](https://prnt.sc/q9a04y)
 
-How to set them you to decide. But they are important for proper data saving / retrieving and email notification process.
+Enjoy!
