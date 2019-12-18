@@ -17,6 +17,9 @@ Required application variables:
  * SMTP_EMAIL_NAME=${SMTP_EMAIL_NAME}
  * Redis_URL=${Redis_URL}
  * Redis_PASS=${Redis_PASS}
+ * SIGNING_KEY=${SIGNING_KEY}
+ * VALID_ISSUER=${VALID_ISSUER}
+ * VALID_AUDIENCE=${VALID_AUDIENCE}
 
 [Environment variables as file](https://prnt.sc/q9a04y)
 
